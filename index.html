@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RedDeadImpala</title>
+  <meta name="description" content="Official site for RedDeadImpala — videos, links, and socials." />
+  <style>
+    :root { --bg:#0b0f0d; --card:#121a16; --text:#e8f0eb; --muted:#a8b6af; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      background:radial-gradient(900px 500px at 20% 10%, #153325 0%, rgba(21,51,37,0) 60%),
+                 radial-gradient(700px 450px at 85% 25%, #3a1b1b 0%, rgba(58,27,27,0) 55%),
+                 var(--bg); color:var(--text);}
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{width:min(520px,100%);background:rgba(18,26,22,.86);border:1px solid rgba(232,240,235,.12);
+      border-radius:18px;padding:22px;backdrop-filter:blur(10px); box-shadow:0 20px 60px rgba(0,0,0,.45)}
+    .top{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+    .logo{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+      background:linear-gradient(135deg,#1d5b3d,#7a2b2b); border:1px solid rgba(232,240,235,.16)}
+    h1{font-size:26px;margin:0}
+    p{margin:6px 0 0;color:var(--muted);line-height:1.35}
+    .btns{display:grid;gap:10px;margin-top:16px}
+    a.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;
+      border-radius:14px;text-decoration:none;color:var(--text);
+      background:rgba(232,240,235,.06);border:1px solid rgba(232,240,235,.14)}
+    a.btn:hover{transform:translateY(-1px);background:rgba(232,240,235,.09)}
+    .tag{font-size:12px;color:var(--muted)}
+    .footer{margin-top:16px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}
+    .small{opacity:.9}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <div class="top">
+        <div class="logo" aria-hidden="true">🐎</div>
+        <div>
+          <h1>RedDeadImpala</h1>
+          <p>RDR2 moments, edits, mods, and wild west chaos. 🤠</p>
+        </div>
+      </div>
+
+      <div class="btns">
+        <a class="btn" href="https://youtube.com" target="_blank" rel="noopener">
+          <span>📺 YouTube</span><span class="tag">Watch videos →</span>
+        </a>
+        <a class="btn" href="https://tiktok.com" target="_blank" rel="noopener">
+          <span>🎬 TikTok</span><span class="tag">Short clips →</span>
+        </a>
+        <a class="btn" href="https://instagram.com" target="_blank" rel="noopener">
+          <span>📸 Instagram</span><span class="tag">Posts →</span>
+        </a>
+        <a class="btn" href="https://discord.com" target="_blank" rel="noopener">
+          <span>💬 Discord</span><span class="tag">Join the crew →</span>
+        </a>
+        <a class="btn" href="mailto:youremail@example.com">
+          <span>✉️ Contact</span><span class="tag">Email →</span>
+        </a>
+      </div>
+
+      <div class="footer">
+        <span class="small">© <span id="y"></span> RedDeadImpala</span>
+        <span class="small">Made with a lil grit 🦬</span>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
